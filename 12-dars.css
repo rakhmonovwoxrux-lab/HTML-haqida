@@ -1,0 +1,13 @@
+table{
+    border-collapse: collapse;
+    margin: auto;
+}
+#td1{
+    background-color: green;
+}
+#td2{
+    background-color: rgba(250, 246, 246, 0.842);
+}
+#td3{
+    
+}
